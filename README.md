@@ -202,3 +202,10 @@ tests/        api.test.mjs (integration tests: auth, CRUD, authorization, WS)
   (owner/admin/member) are stored but not yet enforced beyond membership.
 - The demo account is a convenience for review; remove/disable it before any
   real deployment, and always set `JWT_SECRET` in production.
+
+## Live demo
+
+https://credex-task-board.nivedhbhat15.workers.dev
+
+Deployed on Cloudflare Workers + D1 (see `deploy/README.md`); the local
+Express + SQLite version above is the canonical run.
