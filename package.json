@@ -1,0 +1,32 @@
+{
+  "name": "credex-task-board",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Real-Time Collaborative Task Board - Credex assignment",
+  "scripts": {
+    "dev:server": "tsc -p tsconfig.server.json && node dist-server/index.js",
+    "dev:client": "vite --port 5173",
+    "build": "tsc -p tsconfig.server.json && vite build",
+    "build:server": "tsc -p tsconfig.server.json",
+    "start": "node dist-server/index.js",
+    "test": "tsc -p tsconfig.server.json && node --test tests/api.test.mjs"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/ws": "^8.5.13",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3"
+  },
+  "engines": { "node": ">=22.5" }
+}

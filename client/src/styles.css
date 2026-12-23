@@ -1,0 +1,36 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: #0f172a; color: #e2e8f0; }
+button { cursor: pointer; border: 0; border-radius: 8px; padding: 8px 14px; background: #2563eb; color: #fff; font-size: 14px; }
+button:hover { filter: brightness(1.15); }
+button.ghost { background: transparent; color: #93c5fd; border: 1px dashed #334155; width: 100%; margin: 4px 0; text-align: left; }
+button.danger { background: #dc2626; }
+button.tiny { background: transparent; color: #94a3b8; padding: 0 6px; float: right; font-size: 18px; }
+input, textarea { width: 100%; padding: 10px; margin: 6px 0; border-radius: 8px; border: 1px solid #334155; background: #1e293b; color: #e2e8f0; }
+.muted { color: #94a3b8; font-size: 13px; }
+.auth { max-width: 400px; margin: 8vh auto; background: #1e293b; padding: 32px; border-radius: 16px; display: flex; flex-direction: column; gap: 4px; }
+.auth h1 { margin: 0 0 4px; } .auth .primary { margin-top: 10px; padding: 12px; font-weight: 600; }
+.layout { display: flex; min-height: 100vh; }
+aside { width: 270px; flex-shrink: 0; background: #111c33; padding: 20px; overflow-y: auto; }
+aside h1 { font-size: 22px; margin: 0; } aside h3 { margin: 22px 0 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: #94a3b8; }
+.item { display: block; width: 100%; text-align: left; background: transparent; color: #e2e8f0; margin: 2px 0; }
+.item.active { background: #2563eb; } .member { font-size: 14px; padding: 3px 0; } .logout { margin-top: 28px; }
+main { flex: 1; padding: 24px; overflow-x: auto; }
+.board-head { display: flex; align-items: center; gap: 16px; } .board-head h2 { margin: 0; }
+.board-head .ghost { width: auto; }
+.live { font-size: 13px; color: #94a3b8; } .live.on { color: #4ade80; }
+.lists { display: flex; gap: 16px; align-items: flex-start; margin-top: 18px; }
+.list { background: #1e293b; border-radius: 12px; padding: 14px; width: 290px; flex-shrink: 0; min-height: 180px; }
+.list h4 { margin: 0 0 12px; }
+.card { background: #0f172a; border: 1px solid #334155; border-radius: 10px; padding: 12px; margin-bottom: 10px; cursor: grab; }
+.card:active { cursor: grabbing; } .card p { margin: 6px 0; color: #cbd5e1; font-size: 14px; }
+.activity { margin-top: 28px; background: #111c33; border-radius: 12px; padding: 16px 20px; max-width: 900px; }
+.act { padding: 4px 0; font-size: 14px; border-bottom: 1px solid #1e293b; }
+.error { background: #7f1d1d; padding: 10px 14px; border-radius: 8px; margin-bottom: 12px; cursor: pointer; }
+.notice { background: #14532d; padding: 10px 14px; border-radius: 8px; margin-bottom: 12px; }
+.empty { max-width: 640px; margin-top: 8vh; line-height: 1.6; }
+.overlay { position: fixed; inset: 0; background: rgba(0,0,0,.65); display: flex; align-items: center; justify-content: center; z-index: 10; }
+.modal { background: #1e293b; border-radius: 16px; padding: 26px; width: min(560px, 92vw); max-height: 90vh; overflow-y: auto; }
+.row { display: flex; gap: 8px; align-items: center; margin: 10px 0; } .row input { margin: 0; }
+.comment { padding: 8px 0; border-bottom: 1px solid #334155; font-size: 14px; }
+
+.card strong { display: block; margin-bottom: 4px; }
